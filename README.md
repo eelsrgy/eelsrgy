@@ -9,7 +9,8 @@
 
   <br/>
 <br/>
-<p align="left"><txt/> jyuno ഒ·˚ or gyoya, asamu . ഒ·˚ 15y
+<p align="left"><txt/> 
+ <p align="left"><txt/>  jyuno ഒ·˚ or gyoya, asamu . ഒ·˚ 15y
 <p align="left"><txt/> .✦ ݁˖ enneahumans , bsd , tougen , gfin ₊˚⊹
  <p align="left<img width="736" height="736" alt="Untitled186_20261206091133" src="https://github.com/user-attachments/assets/01a5e845-9230-469a-9439-511e1ce7fdfa" />
 <p align="left"><txt/> ꉂ(˵˃ ᗜ ˂˵) I love making friends, int pls ⋆.˚
