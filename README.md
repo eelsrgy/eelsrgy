@@ -1,16 +1,20 @@
-<p align="center"><img width="1500" src="https://github.com/user-attachments/assets/b159fa1c-672a-4652-8b1e-edcfd61f61f0" alt="logo">
+
+
+<p align="center"><img width="1200" src="https://github.com/user-attachments/assets/5411f0b9-46e0-4114-ab08-becf0982f0a0" alt="logo">
 
 <p align="center"><txt/> ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
-  <br/>
+  
  <img align="left" width="500" src="https://github.com/user-attachments/assets/f987156c-2924-4a44-af16-77ee570279a8" alt="Description"> <br clear="right"/>
 <br/>
-<br/>
+
+  <br/>
 <br/>
 <p align="left"><txt/> jyuno ഒ·˚ or gyoya, asamu . ഒ·˚ 15y
 <p align="left"><txt/> .✦ ݁˖ enneahumans , bsd , tougen , gfin ₊˚⊹
  <p align="left<img width="736" height="736" alt="Untitled186_20261206091133" src="https://github.com/user-attachments/assets/01a5e845-9230-469a-9439-511e1ce7fdfa" />
 <p align="left"><txt/> ꉂ(˵˃ ᗜ ˂˵) I love making friends, int pls ⋆.˚
-<br/>
+
+  <br/>
 <br/>
 <br/>
 
@@ -25,4 +29,5 @@
 <br/>
 <p align="center"><txt/> . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
   <br/>
-<p align="center"><img width="1500" src="https://github.com/user-attachments/assets/b159fa1c-672a-4652-8b1e-edcfd61f61f0" alt="logo">
+<p align="center"><img width="1500" src="https://github.com/user-attachments/assets/7c6f4d90-355a-441b-a729-e960ff7ff75f" alt="logo">
+
